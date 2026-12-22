@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: runtime
     strategy:
       matrix:
         python-version: ['3.11', '3.12', '3.13']
